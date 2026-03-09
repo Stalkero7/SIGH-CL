@@ -1,0 +1,136 @@
+[
+  {
+    "nombre": "Raul",
+    "asignaturas": [
+      "Tecnologia"
+    ],
+    "horas_pedagogicas_max": 33,
+    "no_disponible": {
+      "Lunes": [],
+      "Martes": [],
+      "Miércoles": [],
+      "Jueves": [],
+      "Viernes": []
+    },
+    "cursos_asignados": [
+      "1° MA",
+      "1° MB",
+      "2° MA",
+      "2° BB",
+      "3° MA",
+      "3° MB",
+      "4° MA",
+      "4° MB"
+    ]
+  },
+  {
+    "nombre": "Julia",
+    "asignaturas": [
+      "Matematicas"
+    ],
+    "horas_pedagogicas_max": 33,
+    "no_disponible": {
+      "Lunes": [
+        "10:15-11:00",
+        "14:45-15:30"
+      ],
+      "Martes": [],
+      "Miércoles": [
+        "10:15-11:00",
+        "14:00-14:45"
+      ],
+      "Jueves": [
+        "15:30-16:15"
+      ],
+      "Viernes": [
+        "08:45-09:30",
+        "10:15-11:00"
+      ]
+    },
+    "cursos_asignados": [
+      "1° MA",
+      "1° MB",
+      "2° MA",
+      "2° BB",
+      "3° MA",
+      "3° MB",
+      "4° MA",
+      "4° MB"
+    ]
+  },
+  {
+    "nombre": "Hanna",
+    "asignaturas": [
+      "Lenguaje"
+    ],
+    "horas_pedagogicas_max": 22,
+    "no_disponible": {
+      "Lunes": [
+        "16:15-17:00",
+        "14:00-14:45"
+      ],
+      "Martes": [
+        "12:30-13:15"
+      ],
+      "Miércoles": [],
+      "Jueves": [
+        "08:45-09:30",
+        "14:00-14:45"
+      ],
+      "Viernes": [
+        "16:15-17:00",
+        "14:00-14:45",
+        "15:30-16:15"
+      ]
+    },
+    "cursos_asignados": [
+      "1° MB",
+      "2° BB",
+      "3° MA",
+      "3° MB",
+      "4° MA"
+    ]
+  },
+  {
+    "nombre": "Fresia",
+    "asignaturas": [
+      "Educación Física"
+    ],
+    "horas_pedagogicas_max": 15,
+    "no_disponible": {
+      "Lunes": [],
+      "Martes": [],
+      "Miércoles": [],
+      "Jueves": [],
+      "Viernes": []
+    },
+    "cursos_asignados": [
+      "2° MA",
+      "3° MA"
+    ]
+  },
+  {
+    "nombre": "asdas",
+    "asignaturas": [
+      "Historia, Geografía y Ciencias Sociales"
+    ],
+    "horas_pedagogicas_max": 32,
+    "no_disponible": {
+      "Lunes": [],
+      "Martes": [],
+      "Miércoles": [],
+      "Jueves": [],
+      "Viernes": []
+    },
+    "cursos_asignados": [
+      "1° MA",
+      "1° MB",
+      "2° MA",
+      "2° BB",
+      "3° MA",
+      "3° MB",
+      "4° MA",
+      "4° MB"
+    ]
+  }
+]

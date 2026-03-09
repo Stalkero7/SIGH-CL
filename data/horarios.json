@@ -1,0 +1,419 @@
+{
+  "1° MA": {
+    "Lunes": {
+      "08:00-08:45": "Educación Física - Fresia",
+      "08:45-09:30": "Educación Física - Fresia",
+      "10:15-11:00": "Educación Física - Fresia",
+      "11:00-11:45": "Educación Física - Fresia",
+      "13:15-14:00": "Lenguaje y Comunicación",
+      "14:00-14:45": "Lenguaje y Comunicación",
+      "15:30-16:15": "Lenguaje y Comunicación",
+      "16:15-17:00": "Lenguaje y Comunicación"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Matemática",
+      "10:15-11:00": "Matemática",
+      "11:00-11:45": "Matemática",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Historia y Ciencias Sociales",
+      "15:30-16:15": "Historia y Ciencias Sociales",
+      "16:15-17:00": "Historia y Ciencias Sociales"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Matemática",
+      "08:45-09:30": "Historia y Ciencias Sociales",
+      "10:15-11:00": "Ciencias",
+      "11:00-11:45": "Ciencias",
+      "13:15-14:00": "Ciencias",
+      "14:00-14:45": "Ciencias",
+      "15:30-16:15": "Inglés",
+      "16:15-17:00": "Inglés"
+    },
+    "Jueves": {
+      "08:00-08:45": "Inglés",
+      "08:45-09:30": "Inglés",
+      "10:15-11:00": "Artes",
+      "11:00-11:45": "Artes",
+      "13:15-14:00": "Tecnología",
+      "14:00-14:45": "Tecnología",
+      "15:30-16:15": "Orientación",
+      "16:15-17:00": "Filosofía"
+    },
+    "Viernes": {
+      "08:00-08:45": "Filosofía"
+    }
+  },
+  "2°E": {
+    "Lunes": {
+      "08:00-08:45": "Lenguaje - rita",
+      "08:45-09:30": "Lenguaje - rita",
+      "10:15-11:00": "Lenguaje - rita",
+      "11:00-11:45": "Lenguaje - rita",
+      "13:15-14:00": "Matematicas - Julia",
+      "14:00-14:45": "Matematicas - Julia"
+    },
+    "Martes": {
+      "08:00-08:45": "Matematicas - Julia",
+      "08:45-09:30": "Matematicas - Julia",
+      "10:15-11:00": "Ciencias - Raul",
+      "11:00-11:45": "Ciencias - Raul",
+      "13:15-14:00": "Lenguaje - rita",
+      "14:00-14:45": "Lenguaje - rita"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Ciencias - Raul",
+      "08:45-09:30": "Ciencias - Raul",
+      "10:15-11:00": "Matematicas - Julia",
+      "11:00-11:45": "Matematicas - Julia",
+      "13:15-14:00": "Tecnologia - huu",
+      "14:00-14:45": "Tecnologia - huu"
+    },
+    "Jueves": {
+      "08:00-08:45": "Tecnologia - huu",
+      "08:45-09:30": "Tecnologia - huu",
+      "10:15-11:00": "Tecnologia - huu",
+      "11:00-11:45": "Tecnologia - huu"
+    },
+    "Viernes": {}
+  },
+  "4° BA": {
+    "Lunes": {
+      "08:00-08:45": "Matematicas - Julia",
+      "08:45-09:30": "Matematicas - Julia",
+      "10:15-11:00": "Matematicas - Julia",
+      "11:00-11:45": "Matematicas - Julia",
+      "13:15-14:00": "Lenguaje - rita",
+      "14:00-14:45": "Lenguaje - rita",
+      "15:30-16:15": "Lenguaje - rita",
+      "16:15-17:00": "Lenguaje - rita"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje - rita",
+      "08:45-09:30": "Lenguaje - rita",
+      "10:15-11:00": "Lenguaje - rita",
+      "11:00-11:45": "Lenguaje - rita",
+      "13:15-14:00": "Matematicas - Julia"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Lenguaje - rita",
+      "08:45-09:30": "Lenguaje - rita",
+      "13:15-14:00": "Matematicas - Julia"
+    },
+    "Jueves": {
+      "15:30-16:15": "Matematicas - Julia",
+      "16:15-17:00": "Matematicas - Julia"
+    },
+    "Viernes": {
+      "13:15-14:00": "Matematicas - Julia",
+      "14:00-14:45": "Matematicas - Julia"
+    }
+  },
+  "1° MB": {
+    "Lunes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Lenguaje y Comunicación",
+      "10:15-11:00": "Lenguaje y Comunicación",
+      "11:00-11:45": "Lenguaje y Comunicación",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Matemática",
+      "16:15-17:00": "Matemática"
+    },
+    "Martes": {
+      "08:00-08:45": "Educación Física - Fresia",
+      "08:45-09:30": "Educación Física - Fresia",
+      "10:15-11:00": "Educación Física - Fresia",
+      "11:00-11:45": "Educación Física - Fresia",
+      "13:15-14:00": "Lenguaje y Comunicación",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Historia y Ciencias Sociales",
+      "16:15-17:00": "Historia y Ciencias Sociales"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Historia y Ciencias Sociales",
+      "08:45-09:30": "Historia y Ciencias Sociales",
+      "10:15-11:00": "Ciencias",
+      "11:00-11:45": "Ciencias",
+      "13:15-14:00": "Ciencias",
+      "14:00-14:45": "Ciencias",
+      "15:30-16:15": "Inglés",
+      "16:15-17:00": "Inglés"
+    },
+    "Jueves": {
+      "08:00-08:45": "Inglés",
+      "08:45-09:30": "Inglés",
+      "10:15-11:00": "Artes",
+      "11:00-11:45": "Artes",
+      "13:15-14:00": "Tecnología",
+      "14:00-14:45": "Tecnología",
+      "15:30-16:15": "Orientación",
+      "16:15-17:00": "Filosofía"
+    },
+    "Viernes": {
+      "08:00-08:45": "Filosofía"
+    }
+  },
+  "2° MA": {
+    "Lunes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Lenguaje y Comunicación",
+      "10:15-11:00": "Lenguaje y Comunicación",
+      "11:00-11:45": "Lenguaje y Comunicación",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Matemática",
+      "16:15-17:00": "Matemática"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Matemática",
+      "10:15-11:00": "Historia y Ciencias Sociales",
+      "11:00-11:45": "Historia y Ciencias Sociales",
+      "13:15-14:00": "Historia y Ciencias Sociales",
+      "14:00-14:45": "Historia y Ciencias Sociales",
+      "15:30-16:15": "Ciencias",
+      "16:15-17:00": "Ciencias"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Educación Física - Fresia",
+      "08:45-09:30": "Educación Física - Fresia",
+      "10:15-11:00": "Educación Física - Fresia",
+      "11:00-11:45": "Educación Física - Fresia",
+      "13:15-14:00": "Ciencias",
+      "14:00-14:45": "Ciencias",
+      "15:30-16:15": "Inglés",
+      "16:15-17:00": "Inglés"
+    },
+    "Jueves": {
+      "08:00-08:45": "Inglés",
+      "08:45-09:30": "Inglés",
+      "10:15-11:00": "Artes",
+      "11:00-11:45": "Artes",
+      "13:15-14:00": "Tecnología",
+      "14:00-14:45": "Tecnología",
+      "15:30-16:15": "Orientación",
+      "16:15-17:00": "Filosofía"
+    },
+    "Viernes": {
+      "08:00-08:45": "Filosofía"
+    }
+  },
+  "2° BB": {
+    "Lunes": {
+      "08:00-08:45": "Historia, Geografía y Ciencias Sociales - asdas",
+      "08:45-09:30": "Historia, Geografía y Ciencias Sociales - asdas",
+      "10:15-11:00": "Historia, Geografía y Ciencias Sociales - asdas",
+      "11:00-11:45": "Historia, Geografía y Ciencias Sociales - asdas",
+      "13:15-14:00": "Lenguaje y Comunicación",
+      "14:00-14:45": "Lenguaje y Comunicación",
+      "15:30-16:15": "Lenguaje y Comunicación",
+      "16:15-17:00": "Lenguaje y Comunicación"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Lenguaje y Comunicación",
+      "10:15-11:00": "Lenguaje y Comunicación",
+      "11:00-11:45": "Lenguaje y Comunicación",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Matemática",
+      "16:15-17:00": "Matemática"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Matemática",
+      "08:45-09:30": "Matemática",
+      "10:15-11:00": "Ciencias Naturales",
+      "11:00-11:45": "Ciencias Naturales",
+      "13:15-14:00": "Ciencias Naturales",
+      "14:00-14:45": "Artes Visuales",
+      "15:30-16:15": "Artes Visuales",
+      "16:15-17:00": "Música"
+    },
+    "Jueves": {
+      "08:00-08:45": "Educación Física - Fresia",
+      "08:45-09:30": "Educación Física - Fresia",
+      "10:15-11:00": "Educación Física - Fresia",
+      "11:00-11:45": "Educación Física - Fresia",
+      "13:15-14:00": "Música",
+      "14:00-14:45": "Inglés",
+      "15:30-16:15": "Inglés",
+      "16:15-17:00": "Tecnología"
+    },
+    "Viernes": {
+      "08:00-08:45": "Orientación"
+    }
+  },
+  "3° MA": {
+    "Lunes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Lenguaje y Comunicación",
+      "10:15-11:00": "Lenguaje y Comunicación",
+      "11:00-11:45": "Lenguaje y Comunicación",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Matemática",
+      "16:15-17:00": "Matemática"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Matemática",
+      "10:15-11:00": "Historia y Ciencias Sociales",
+      "11:00-11:45": "Historia y Ciencias Sociales",
+      "13:15-14:00": "Historia y Ciencias Sociales",
+      "14:00-14:45": "Historia y Ciencias Sociales",
+      "15:30-16:15": "Ciencias",
+      "16:15-17:00": "Ciencias"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Ciencias",
+      "08:45-09:30": "Ciencias",
+      "10:15-11:00": "Inglés",
+      "11:00-11:45": "Inglés",
+      "13:15-14:00": "Inglés",
+      "14:00-14:45": "Inglés",
+      "15:30-16:15": "Artes",
+      "16:15-17:00": "Artes"
+    },
+    "Jueves": {
+      "08:00-08:45": "Educación Física",
+      "08:45-09:30": "Educación Física",
+      "10:15-11:00": "Educación Física",
+      "11:00-11:45": "Tecnología",
+      "13:15-14:00": "Tecnología",
+      "14:00-14:45": "Orientación",
+      "15:30-16:15": "Filosofía",
+      "16:15-17:00": "Filosofía"
+    },
+    "Viernes": {}
+  },
+  "3° MB": {
+    "Lunes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Lenguaje y Comunicación",
+      "10:15-11:00": "Lenguaje y Comunicación",
+      "11:00-11:45": "Lenguaje y Comunicación",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Matemática",
+      "16:15-17:00": "Matemática"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Matemática",
+      "10:15-11:00": "Historia y Ciencias Sociales",
+      "11:00-11:45": "Historia y Ciencias Sociales",
+      "13:15-14:00": "Historia y Ciencias Sociales",
+      "14:00-14:45": "Historia y Ciencias Sociales",
+      "15:30-16:15": "Ciencias",
+      "16:15-17:00": "Ciencias"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Ciencias",
+      "08:45-09:30": "Ciencias",
+      "10:15-11:00": "Inglés",
+      "11:00-11:45": "Inglés",
+      "13:15-14:00": "Inglés",
+      "14:00-14:45": "Inglés",
+      "15:30-16:15": "Artes",
+      "16:15-17:00": "Artes"
+    },
+    "Jueves": {
+      "08:00-08:45": "Educación Física",
+      "08:45-09:30": "Educación Física",
+      "10:15-11:00": "Educación Física",
+      "11:00-11:45": "Tecnología",
+      "13:15-14:00": "Tecnología",
+      "14:00-14:45": "Orientación",
+      "15:30-16:15": "Filosofía",
+      "16:15-17:00": "Filosofía"
+    },
+    "Viernes": {}
+  },
+  "4° MA": {
+    "Lunes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Lenguaje y Comunicación",
+      "10:15-11:00": "Lenguaje y Comunicación",
+      "11:00-11:45": "Lenguaje y Comunicación",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Matemática",
+      "16:15-17:00": "Matemática"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Matemática",
+      "10:15-11:00": "Historia y Ciencias Sociales",
+      "11:00-11:45": "Historia y Ciencias Sociales",
+      "13:15-14:00": "Historia y Ciencias Sociales",
+      "14:00-14:45": "Historia y Ciencias Sociales",
+      "15:30-16:15": "Ciencias",
+      "16:15-17:00": "Ciencias"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Ciencias",
+      "08:45-09:30": "Ciencias",
+      "10:15-11:00": "Inglés",
+      "11:00-11:45": "Inglés",
+      "13:15-14:00": "Inglés",
+      "14:00-14:45": "Inglés",
+      "15:30-16:15": "Artes",
+      "16:15-17:00": "Artes"
+    },
+    "Jueves": {
+      "08:00-08:45": "Educación Física",
+      "08:45-09:30": "Educación Física",
+      "10:15-11:00": "Educación Física",
+      "11:00-11:45": "Tecnología",
+      "13:15-14:00": "Tecnología",
+      "14:00-14:45": "Orientación",
+      "15:30-16:15": "Filosofía",
+      "16:15-17:00": "Filosofía"
+    },
+    "Viernes": {}
+  },
+  "4° MB": {
+    "Lunes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Lenguaje y Comunicación",
+      "10:15-11:00": "Lenguaje y Comunicación",
+      "11:00-11:45": "Lenguaje y Comunicación",
+      "13:15-14:00": "Matemática",
+      "14:00-14:45": "Matemática",
+      "15:30-16:15": "Matemática",
+      "16:15-17:00": "Matemática"
+    },
+    "Martes": {
+      "08:00-08:45": "Lenguaje y Comunicación",
+      "08:45-09:30": "Matemática",
+      "10:15-11:00": "Historia y Ciencias Sociales",
+      "11:00-11:45": "Historia y Ciencias Sociales",
+      "13:15-14:00": "Historia y Ciencias Sociales",
+      "14:00-14:45": "Historia y Ciencias Sociales",
+      "15:30-16:15": "Ciencias",
+      "16:15-17:00": "Ciencias"
+    },
+    "Miércoles": {
+      "08:00-08:45": "Ciencias",
+      "08:45-09:30": "Ciencias",
+      "10:15-11:00": "Inglés",
+      "11:00-11:45": "Inglés",
+      "13:15-14:00": "Inglés",
+      "14:00-14:45": "Inglés",
+      "15:30-16:15": "Artes",
+      "16:15-17:00": "Artes"
+    },
+    "Jueves": {
+      "08:00-08:45": "Educación Física",
+      "08:45-09:30": "Educación Física",
+      "10:15-11:00": "Educación Física",
+      "11:00-11:45": "Tecnología",
+      "13:15-14:00": "Tecnología",
+      "14:00-14:45": "Orientación",
+      "15:30-16:15": "Filosofía",
+      "16:15-17:00": "Filosofía"
+    },
+    "Viernes": {}
+  }
+}

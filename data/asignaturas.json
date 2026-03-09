@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "Ciencias",
+    "horas_semanales_requeridas": 8,
+    "curso": "1°E"
+  },
+  {
+    "nombre": "Matematicas",
+    "horas_semanales_requeridas": 4,
+    "curso": "1°E"
+  },
+  {
+    "nombre": "Lenguaje",
+    "horas_semanales_requeridas": 12,
+    "curso": "1°E"
+  },
+  {
+    "nombre": "Tecnologia",
+    "horas_semanales_requeridas": 5,
+    "curso": "1°E"
+  }
+]

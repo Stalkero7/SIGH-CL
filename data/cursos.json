@@ -1,0 +1,202 @@
+[
+  {
+    "nombre": "1° MA",
+    "nivel": "Media",
+    "grado": 1,
+    "letra": "A",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 5,
+      "Matemática": 5,
+      "Historia y Ciencias Sociales": 4,
+      "Ciencias": 4,
+      "Inglés": 4,
+      "Artes": 2,
+      "Educación Física": 3,
+      "Tecnología": 2,
+      "Orientación": 1,
+      "Filosofía": 2
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  },
+  {
+    "nombre": "1° MB",
+    "nivel": "Media",
+    "grado": 1,
+    "letra": "B",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 5,
+      "Matemática": 5,
+      "Historia y Ciencias Sociales": 4,
+      "Ciencias": 4,
+      "Inglés": 4,
+      "Artes": 2,
+      "Educación Física": 3,
+      "Tecnología": 2,
+      "Orientación": 1,
+      "Filosofía": 2
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  },
+  {
+    "nombre": "2° MA",
+    "nivel": "Media",
+    "grado": 2,
+    "letra": "A",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 5,
+      "Matemática": 5,
+      "Historia y Ciencias Sociales": 4,
+      "Ciencias": 4,
+      "Inglés": 4,
+      "Artes": 2,
+      "Educación Física": 3,
+      "Tecnología": 2,
+      "Orientación": 1,
+      "Filosofía": 2
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  },
+  {
+    "nombre": "2° BB",
+    "nivel": "Básica",
+    "grado": 2,
+    "letra": "B",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 8,
+      "Matemática": 6,
+      "Ciencias Naturales": 3,
+      "Historia, Geografía y Ciencias Sociales": 3,
+      "Artes Visuales": 2,
+      "Música": 2,
+      "Educación Física": 3,
+      "Inglés": 2,
+      "Tecnología": 1,
+      "Orientación": 1
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  },
+  {
+    "nombre": "3° MA",
+    "nivel": "Media",
+    "grado": 3,
+    "letra": "A",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 5,
+      "Matemática": 5,
+      "Historia y Ciencias Sociales": 4,
+      "Ciencias": 4,
+      "Inglés": 4,
+      "Artes": 2,
+      "Educación Física": 3,
+      "Tecnología": 2,
+      "Orientación": 1,
+      "Filosofía": 2
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  },
+  {
+    "nombre": "3° MB",
+    "nivel": "Media",
+    "grado": 3,
+    "letra": "B",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 5,
+      "Matemática": 5,
+      "Historia y Ciencias Sociales": 4,
+      "Ciencias": 4,
+      "Inglés": 4,
+      "Artes": 2,
+      "Educación Física": 3,
+      "Tecnología": 2,
+      "Orientación": 1,
+      "Filosofía": 2
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  },
+  {
+    "nombre": "4° MA",
+    "nivel": "Media",
+    "grado": 4,
+    "letra": "A",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 5,
+      "Matemática": 5,
+      "Historia y Ciencias Sociales": 4,
+      "Ciencias": 4,
+      "Inglés": 4,
+      "Artes": 2,
+      "Educación Física": 3,
+      "Tecnología": 2,
+      "Orientación": 1,
+      "Filosofía": 2
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  },
+  {
+    "nombre": "4° MB",
+    "nivel": "Media",
+    "grado": 4,
+    "letra": "B",
+    "asignaturas_horas": {
+      "Lenguaje y Comunicación": 5,
+      "Matemática": 5,
+      "Historia y Ciencias Sociales": 4,
+      "Ciencias": 4,
+      "Inglés": 4,
+      "Artes": 2,
+      "Educación Física": 3,
+      "Tecnología": 2,
+      "Orientación": 1,
+      "Filosofía": 2
+    },
+    "recreos": [
+      "10:00-10:15",
+      "12:00-12:45",
+      "15:00-15:15"
+    ],
+    "horario_inicio": "08:00",
+    "horario_fin": "17:30"
+  }
+]
